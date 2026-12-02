@@ -4,7 +4,7 @@
 
 **Built on [Sentin8](https://sentin8.dev), which is [OpenID Certified](https://sentin8.dev/certification)** - the platform underneath this vertical is certified by the OpenID Foundation.
 
-Serv8 is the IT service management vertical of the Sentin8 platform. It implements the fourteen FitSM processes - service portfolio, service level, reporting, availability and continuity, capacity, customer relationship, supplier, incident and service request, problem, configuration, change, release, information security, and continual improvement - as eleven Rust services.
+Serv8 is the IT service management vertical of the Sentin8 platform. It implements the fourteen FitSM processes - service portfolio, service level, reporting, availability and continuity, capacity, customer relationship, supplier, incident and service request, problem, configuration, change, release, information security, and continual improvement - as independent services.
 
 The vertical's distinguishing property is not that agents do the work. It is that every agent is bound to a **named human process owner**. An agent proposes, correlates, drafts, and executes within a declared autonomy level; a human owns the process, approves the risky step, and remains accountable for the outcome.
 
@@ -88,7 +88,7 @@ Serv8 depends on these Sentin8 platform services for cross-cutting concerns:
 | Repository | Contents |
 |---|---|
 | `serv8` | Group documentation, the registration contract, the fleet checks |
-| `serv8-sdk` | The `serv8` facade, eleven contract crates, and the form-time validation plane |
+| `serv8-sdk` | The `serv8` facade, the contract crates, and the form-time validation plane |
 | `serv8-site` | The public website at [serv.sentin8.dev](https://serv.sentin8.dev) |
 | `serv8-agent` … `serv8-mcp` | One repository per service, each self-contained and independently deployable |
 
