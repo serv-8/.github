@@ -1,6 +1,6 @@
 # Serv8 - IT Service Management, Executed by Accountable Agents
 
-**Secure Post-Quantum-Safe IT Service Management, Where Every Agent Answers to a Named Human.**
+**Open-source IT service management where AI agents do the routine work and a named human stays accountable.**
 
 **Built on [Sentin8](https://sentin8.dev), which is [OpenID Certified](https://sentin8.dev/certification)** - the platform underneath this vertical is certified by the OpenID Foundation.
 
