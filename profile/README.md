@@ -2,9 +2,10 @@
 
 **Open-source IT service management where AI agents do the routine work and a named human stays accountable.**
 
-**Built on [Sentin8](https://sentin8.dev), which is [OpenID Certified](https://sentin8.dev/certification)** - the platform underneath this vertical is certified by the OpenID Foundation.
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://github.com/serv-8/serv8/blob/main/LICENSE)
+[![Website](https://img.shields.io/badge/website-serv.sentin8.dev-1a73e8.svg)](https://serv.sentin8.dev)
 
-**Website: [serv.sentin8.dev](https://serv.sentin8.dev/)** - the product pages, the design of record per service, and the security model.
+**Built on [Sentin8](https://sentin8.dev), which is [OpenID Certified](https://sentin8.dev/certification)** - the platform underneath this vertical is certified by the OpenID Foundation.
 
 Serv8 is the IT service management vertical of the Sentin8 platform. It implements the fourteen FitSM processes - service portfolio, service level, reporting, availability and continuity, capacity, customer relationship, supplier, incident and service request, problem, configuration, change, release, information security, and continual improvement - as independent services.
 
